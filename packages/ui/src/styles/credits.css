@@ -1,0 +1,142 @@
+.credit-top-up {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.credit-top-up-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 10px;
+}
+.credit-top-up-option {
+  display: grid;
+  gap: 7px;
+  padding: 16px 10px;
+  color: var(--color-text);
+  background: transparent;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.credit-top-up-option > span {
+  font-size: 20px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.credit-top-up-option small,
+.credit-top-up-muted,
+.credit-top-up-status small,
+.credit-top-up-history-row small {
+  color: var(--color-muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.credit-top-up-option:hover,
+.credit-top-up-option[aria-pressed="true"] {
+  border-color: var(--color-action-strong);
+  background: var(--color-action-wash);
+}
+.credit-top-up-option:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+.credit-top-up-option:focus-visible,
+.credit-top-up-pay:focus-visible,
+.credit-top-up-history-row:focus-visible {
+  outline: 2px solid var(--color-action-strong);
+  outline-offset: 3px;
+}
+.credit-top-up-status {
+  display: grid;
+  gap: 12px;
+  padding: 14px 0;
+}
+.credit-top-up-status-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.credit-top-up-status-line > .credit-top-up-muted {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.credit-top-up svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.75;
+  flex-shrink: 0;
+}
+.credit-top-up-status-line svg {
+  color: var(--color-action-strong);
+}
+.credit-top-up .credit-top-up-pay {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  background: var(--color-action-strong);
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.credit-top-up-actions {
+  display: grid;
+  gap: 10px;
+}
+.credit-top-up-actions > .desktop-text-button {
+  justify-self: center;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+.credit-top-up-history {
+  display: grid;
+  gap: 4px;
+}
+.credit-top-up-history-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 10px 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.credit-top-up-history-row > span {
+  display: grid;
+  gap: 4px;
+}
+.credit-top-up-history-row > span:last-child {
+  text-align: right;
+}
+.credit-top-up-history-row:hover {
+  background: var(--color-action-wash);
+  border-radius: 6px;
+}
+.credit-top-up-spinner {
+  animation: credit-top-up-spin 1.2s linear infinite;
+}
+@keyframes credit-top-up-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .credit-top-up-spinner {
+    animation: none;
+  }
+}
+@media (max-width: 420px) {
+  .credit-top-up-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

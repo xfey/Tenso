@@ -1,0 +1,38 @@
+# Dependencies and generated outputs
+node_modules/
+dist/
+apps/server/web/
+coverage/
+*.tsbuildinfo
+.vite/
+.cache/
+.eslintcache
+playwright-report/
+test-results/
+tmp/
+*.tgz
+*.dmg
+*.app/
+
+# Local state and credentials
+.env
+.env.*
+.env_*
+*.env
+!.env.example
+.tutti/
+.tutti-dev/
+.codex/
+.agents/
+*.log
+*.db
+*.sqlite*
+*.pem
+*.p12
+*.p8
+*.key
+
+# Editors and OS metadata
+.DS_Store
+.idea/
+.vscode/

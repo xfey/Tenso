@@ -1,0 +1,78 @@
+{
+  "name": "@tutti/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "development": "./src/index.ts",
+      "import": "./dist/index.js"
+    },
+    "./domain": {
+      "types": "./src/domain/index.ts",
+      "development": "./src/domain/index.ts",
+      "import": "./dist/domain/index.js"
+    },
+    "./ids": {
+      "types": "./src/ids/index.ts",
+      "development": "./src/ids/index.ts",
+      "import": "./dist/ids/index.js"
+    },
+    "./schemas/api": {
+      "types": "./src/schemas/api/index.ts",
+      "development": "./src/schemas/api/index.ts",
+      "import": "./dist/schemas/api/index.js"
+    },
+    "./schemas/domain": {
+      "types": "./src/schemas/domain/index.ts",
+      "development": "./src/schemas/domain/index.ts",
+      "import": "./dist/schemas/domain/index.js"
+    },
+    "./schemas/internal": {
+      "types": "./src/schemas/internal/index.ts",
+      "development": "./src/schemas/internal/index.ts",
+      "import": "./dist/schemas/internal/index.js"
+    },
+    "./utils": {
+      "types": "./src/utils/index.ts",
+      "development": "./src/utils/index.ts",
+      "import": "./dist/utils/index.js"
+    },
+    "./utils/command-idempotency": {
+      "types": "./src/utils/command-idempotency/index.ts",
+      "development": "./src/utils/command-idempotency/index.ts",
+      "import": "./dist/utils/command-idempotency/index.js"
+    },
+    "./utils/path-policy": {
+      "types": "./src/utils/path-policy/index.ts",
+      "development": "./src/utils/path-policy/index.ts",
+      "import": "./dist/utils/path-policy/index.js"
+    },
+    "./utils/redaction": {
+      "types": "./src/utils/redaction/index.ts",
+      "development": "./src/utils/redaction/index.ts",
+      "import": "./dist/utils/redaction/index.js"
+    },
+    "./i18n": {
+      "types": "./src/i18n/index.ts",
+      "development": "./src/i18n/index.ts",
+      "import": "./dist/i18n/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.49",
+    "ulid": "^3.0.2"
+  },
+  "license": "Apache-2.0"
+}

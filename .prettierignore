@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+package-lock.json
+.cache/
+apps/server/web/
+third-party/
+
+# Pinned third-party instructions: exact bytes are verified against catalog hashes.
+apps/web/skill-catalog/previews/

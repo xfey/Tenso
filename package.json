@@ -1,0 +1,59 @@
+{
+  "name": "tutti",
+  "version": "0.1.168",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.8.0",
+  "engines": {
+    "node": ">=24 <26",
+    "npm": ">=11 <12"
+  },
+  "workspaces": [
+    "apps/server",
+    "apps/web",
+    "packages/*"
+  ],
+  "scripts": {
+    "desktop:build": "node apps/desktop/build.mjs --development",
+    "dev": "npm run dev:web",
+    "build": "npm run build:packages && npm run build:apps",
+    "build:packages": "npm run build --workspace @tutti/shared && npm run build --workspace @tutti/artifact-inspector && npm run build --workspace @tutti/relay-client && npm run build --workspace @tutti/api-client && npm run build --workspace @tutti/ui",
+    "build:apps": "npm run build --workspace @tutti/server && npm run build --workspace @tutti/web",
+    "clean:build": "node clean-build.mjs",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:integration": "npm run test:integration --workspace @tutti/server",
+    "test:all": "npm run test && npm run test:integration",
+    "lint": "eslint \"apps/**/*.{ts,tsx}\" \"packages/**/*.{ts,tsx}\" --no-error-on-unmatched-pattern",
+    "format": "prettier --write .",
+    "check": "npm run typecheck && npm run lint && npm run test",
+    "pack:dry-run": "npm run clean:build && npm run build && npm run pack:dry-run --workspace @tutti/server",
+    "smoke:packed-cli": "npm run clean:build && npm run build && npm run smoke:packed-cli --workspace @tutti/server",
+    "smoke:desktop-protocol": "npm run build --workspace @tutti/server && npm run smoke:desktop-protocol --workspace @tutti/server",
+    "smoke:codex-app-server": "npm run smoke:codex-app-server --workspace @tutti/server",
+    "smoke:codex-durable-session": "npm run smoke:codex-durable-session --workspace @tutti/server",
+    "smoke:task-bound-follow-up": "npm run smoke:task-bound-follow-up --workspace @tutti/server",
+    "launch": "npm run launch --workspace @tutti/server --",
+    "dev:web": "npm run dev --workspace @tutti/web --if-present",
+    "cli": "tsx --conditions=development apps/server/src/server-shell/cli/cli.ts"
+  },
+  "dependencies": {
+    "prebuild-install": "npm:@scrypted/prebuild-install@7.1.10"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.59.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.12.2",
+    "eslint": "^10.2.1",
+    "prettier": "^3.8.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.1",
+    "vitest": "^4.1.5"
+  },
+  "description": "Tenso clients and local execution runtime for collaborative AI projects.",
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0"
+}

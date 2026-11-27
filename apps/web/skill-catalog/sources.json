@@ -1,0 +1,112 @@
+{
+  "sources": {
+    "anthropics": {
+      "repository": "anthropics/skills",
+      "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "sha256": "2f81fe0297244f9e4fa7673f17a0196009657a08bd1094e9e673c70163ce7d6e",
+      "publisher": "Anthropic",
+      "license": "Apache-2.0"
+    },
+    "copilot": {
+      "repository": "github/awesome-copilot",
+      "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+      "sha256": "629c18d4aa9029fda2d4c1942de730b1014a9266b78309c01a9b6a1247934db9",
+      "publisher": "GitHub community",
+      "license": "MIT"
+    }
+  },
+  "package_versions": {
+    "frontend-design": "1.0.0",
+    "algorithmic-art": "1.0.0",
+    "theme-factory": "1.0.0",
+    "webapp-testing": "1.0.0",
+    "internal-comms": "1.0.0",
+    "documentation-writer": "1.0.0",
+    "create-readme": "1.0.0",
+    "prd": "1.0.0",
+    "markdown-to-html": "1.0.0",
+    "landing-page-conversion-audit": "1.0.0"
+  },
+  "skills": [
+    [
+      "anthropics",
+      "frontend-design",
+      "Frontend design",
+      "Build distinctive, polished websites and interfaces.",
+      "Choose typography, layout and a visual direction tailored to your project.",
+      ""
+    ],
+    [
+      "anthropics",
+      "algorithmic-art",
+      "Generative art",
+      "Create interactive patterns and playful visual experiments.",
+      "Make original, interactive artwork with seeded randomness and p5.js.",
+      "Interactive results load p5.js from its CDN."
+    ],
+    [
+      "anthropics",
+      "theme-factory",
+      "Themes",
+      "Find a consistent palette and typography for your project.",
+      "Apply one of ten bundled visual themes, or develop a custom palette and font pairing.",
+      "Includes a PDF theme showcase."
+    ],
+    [
+      "anthropics",
+      "webapp-testing",
+      "Website testing",
+      "Check pages, interactions and browser errors.",
+      "Use browser automation to test a local website, capture screenshots and investigate interface behavior.",
+      "Requires Python, Playwright and a browser on the project computer."
+    ],
+    [
+      "anthropics",
+      "internal-comms",
+      "Team updates",
+      "Write clear progress reports, announcements and FAQs.",
+      "Create project updates, newsletters and internal communications using bundled writing examples.",
+      ""
+    ],
+    [
+      "copilot",
+      "documentation-writer",
+      "User guides",
+      "Write tutorials, how-to guides and clear explanations.",
+      "Organize documentation around what readers need to learn, do, look up or understand.",
+      ""
+    ],
+    [
+      "copilot",
+      "create-readme",
+      "Project introduction",
+      "Give your project a concise, useful README.",
+      "Review the project and write an introduction that helps new readers understand and use it.",
+      "May read public README examples."
+    ],
+    [
+      "copilot",
+      "prd",
+      "Product requirements",
+      "Turn a product idea into a structured requirements document.",
+      "Describe the problem, users, goals, scope and success criteria for a product or feature.",
+      ""
+    ],
+    [
+      "copilot",
+      "markdown-to-html",
+      "Document to webpage",
+      "Turn Markdown documents into readable web pages.",
+      "Convert Markdown into HTML using tools suited to the project, including Node.js workflows.",
+      "Conversion tools may need to be installed in the project."
+    ],
+    [
+      "copilot",
+      "landing-page-conversion-audit",
+      "Landing page review",
+      "Find where visitors get stuck and what to improve.",
+      "Review messaging, calls to action and page flow using the page and available traffic evidence.",
+      "Provide a page URL or screenshots and any available traffic data."
+    ]
+  ]
+}

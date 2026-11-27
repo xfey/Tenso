@@ -1,0 +1,252 @@
+[
+  {
+    "name": "frontend-design",
+    "title": "Frontend design",
+    "summary": "Build distinctive, polished websites and interfaces.",
+    "description": "Choose typography, layout and a visual direction tailored to your project.",
+    "requirements": "",
+    "publisher": "Anthropic",
+    "license": "Apache-2.0",
+    "repository": "anthropics/skills",
+    "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "version": "1.0.0",
+    "size": 8498,
+    "sha256": "1f83ae98c0c8e32ebb6cc70688460091f13966d412dccd9440ebfdbdfe37f9fe",
+    "previewSize": 9390,
+    "previewSha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+    "releases": [
+      {
+        "sha256": "1f83ae98c0c8e32ebb6cc70688460091f13966d412dccd9440ebfdbdfe37f9fe",
+        "version": "1.0.0",
+        "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+        "repository": "anthropics/skills",
+        "contentSha256": "c9d861e4a187d659d11954f457a3fc963309a04124895e0daa1418770f67262a"
+      }
+    ]
+  },
+  {
+    "name": "algorithmic-art",
+    "title": "Generative art",
+    "summary": "Create interactive patterns and playful visual experiments.",
+    "description": "Make original, interactive artwork with seeded randomness and p5.js.",
+    "requirements": "Interactive results load p5.js from its CDN.",
+    "publisher": "Anthropic",
+    "license": "Apache-2.0",
+    "repository": "anthropics/skills",
+    "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "version": "1.0.0",
+    "size": 19561,
+    "sha256": "218100e20ef519edfe6758a69dd6646717311cf25e9570d7ed69898c1a0ea4ce",
+    "previewSize": 19769,
+    "previewSha256": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
+    "releases": [
+      {
+        "sha256": "218100e20ef519edfe6758a69dd6646717311cf25e9570d7ed69898c1a0ea4ce",
+        "version": "1.0.0",
+        "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+        "repository": "anthropics/skills",
+        "contentSha256": "b0986b3ef3c0df79d557d8199ee72c566d83884e6db1fd831e12d7b504e6b266"
+      }
+    ]
+  },
+  {
+    "name": "theme-factory",
+    "title": "Themes",
+    "summary": "Find a consistent palette and typography for your project.",
+    "description": "Apply one of ten bundled visual themes, or develop a custom palette and font pairing.",
+    "requirements": "Includes a PDF theme showcase.",
+    "publisher": "Anthropic",
+    "license": "Apache-2.0",
+    "repository": "anthropics/skills",
+    "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "version": "1.0.0",
+    "size": 123774,
+    "sha256": "413ed7bccfdb6fecbd5a3cd77321114efc2ec2c3b7b6fae429221c301d671bf1",
+    "previewSize": 3124,
+    "previewSha256": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
+    "releases": [
+      {
+        "sha256": "413ed7bccfdb6fecbd5a3cd77321114efc2ec2c3b7b6fae429221c301d671bf1",
+        "version": "1.0.0",
+        "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+        "repository": "anthropics/skills",
+        "contentSha256": "c41259c531db8e8c286a87185dc565c1c4ebf6ea0275150b22bda39ed1bc1593"
+      }
+    ]
+  },
+  {
+    "name": "webapp-testing",
+    "title": "Website testing",
+    "summary": "Check pages, interactions and browser errors.",
+    "description": "Use browser automation to test a local website, capture screenshots and investigate interface behavior.",
+    "requirements": "Requires Python, Playwright and a browser on the project computer.",
+    "publisher": "Anthropic",
+    "license": "Apache-2.0",
+    "repository": "anthropics/skills",
+    "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "version": "1.0.0",
+    "size": 9998,
+    "sha256": "4b1272ce69893c7d7eb4a52c00fab81abf5b34e768421746d1a4101ee60ce83d",
+    "previewSize": 3913,
+    "previewSha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
+    "releases": [
+      {
+        "sha256": "4b1272ce69893c7d7eb4a52c00fab81abf5b34e768421746d1a4101ee60ce83d",
+        "version": "1.0.0",
+        "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+        "repository": "anthropics/skills",
+        "contentSha256": "f0f2e0bfe33dd5ce45d3e2bbb451df68da356035f4335840d99d5c58d380f4e4"
+      }
+    ]
+  },
+  {
+    "name": "internal-comms",
+    "title": "Team updates",
+    "summary": "Write clear progress reports, announcements and FAQs.",
+    "description": "Create project updates, newsletters and internal communications using bundled writing examples.",
+    "requirements": "",
+    "publisher": "Anthropic",
+    "license": "Apache-2.0",
+    "repository": "anthropics/skills",
+    "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+    "version": "1.0.0",
+    "size": 10414,
+    "sha256": "1f341cdf98149330bf9cfbe8b05f1a1e08c5b519991e19dd24938aca5b9714c1",
+    "previewSize": 1511,
+    "previewSha256": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
+    "releases": [
+      {
+        "sha256": "1f341cdf98149330bf9cfbe8b05f1a1e08c5b519991e19dd24938aca5b9714c1",
+        "version": "1.0.0",
+        "revision": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+        "repository": "anthropics/skills",
+        "contentSha256": "f9bd1a19946b2ab4d3cb92d75caf1e146f97d25b0efdb1adef99e30e268638b1"
+      }
+    ]
+  },
+  {
+    "name": "documentation-writer",
+    "title": "User guides",
+    "summary": "Write tutorials, how-to guides and clear explanations.",
+    "description": "Organize documentation around what readers need to learn, do, look up or understand.",
+    "requirements": "",
+    "publisher": "GitHub community",
+    "license": "MIT",
+    "repository": "github/awesome-copilot",
+    "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+    "version": "1.0.0",
+    "size": 2617,
+    "sha256": "d806aef945d69c012cad2eb4fa29812ba01744c1491f4f006144ccbf796d0ea7",
+    "previewSize": 2748,
+    "previewSha256": "7e8244988c9f4eb63bf8c0edf160578544621eb96e5e51e2d848f1401c5de8f1",
+    "releases": [
+      {
+        "sha256": "d806aef945d69c012cad2eb4fa29812ba01744c1491f4f006144ccbf796d0ea7",
+        "version": "1.0.0",
+        "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+        "repository": "github/awesome-copilot",
+        "contentSha256": "3e3c6f6d9e7cc12466adabfff485d636f25381f6b6a3b6da534e5b9a4fc2d8ed"
+      }
+    ]
+  },
+  {
+    "name": "create-readme",
+    "title": "Project introduction",
+    "summary": "Give your project a concise, useful README.",
+    "description": "Review the project and write an introduction that helps new readers understand and use it.",
+    "requirements": "May read public README examples.",
+    "publisher": "GitHub community",
+    "license": "MIT",
+    "repository": "github/awesome-copilot",
+    "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+    "version": "1.0.0",
+    "size": 1914,
+    "sha256": "65ec42d21c6ac73583dca3bae0d4e5c1f5fb06e27541b5b054fd92d82f79ae10",
+    "previewSize": 1331,
+    "previewSha256": "a93f9161bef324e3a1550fc79d4f01b660a3fb7eadc4455677d9ace4da2965ac",
+    "releases": [
+      {
+        "sha256": "65ec42d21c6ac73583dca3bae0d4e5c1f5fb06e27541b5b054fd92d82f79ae10",
+        "version": "1.0.0",
+        "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+        "repository": "github/awesome-copilot",
+        "contentSha256": "fab80ec07148570fecb6a492ea6545731b2893b6536d1e031b1fc1bec1d63e0a"
+      }
+    ]
+  },
+  {
+    "name": "prd",
+    "title": "Product requirements",
+    "summary": "Turn a product idea into a structured requirements document.",
+    "description": "Describe the problem, users, goals, scope and success criteria for a product or feature.",
+    "requirements": "",
+    "publisher": "GitHub community",
+    "license": "MIT",
+    "repository": "github/awesome-copilot",
+    "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+    "version": "1.0.0",
+    "size": 3312,
+    "sha256": "71e2d0cf1b4b52facfc923246e7c1463ae5e8587df1d6e09e253f3df746b9e80",
+    "previewSize": 4307,
+    "previewSha256": "6772e6f0fcc7110d625c7f4595e4990e1910007676c36d217eda4e779041d5e5",
+    "releases": [
+      {
+        "sha256": "71e2d0cf1b4b52facfc923246e7c1463ae5e8587df1d6e09e253f3df746b9e80",
+        "version": "1.0.0",
+        "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+        "repository": "github/awesome-copilot",
+        "contentSha256": "b931e163d2c3ce7a6b33109f3e69e4035f7d107169b6969ed87a4544f70e92b8"
+      }
+    ]
+  },
+  {
+    "name": "markdown-to-html",
+    "title": "Document to webpage",
+    "summary": "Turn Markdown documents into readable web pages.",
+    "description": "Convert Markdown into HTML using tools suited to the project, including Node.js workflows.",
+    "requirements": "Conversion tools may need to be installed in the project.",
+    "publisher": "GitHub community",
+    "license": "MIT",
+    "repository": "github/awesome-copilot",
+    "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+    "version": "1.0.0",
+    "size": 41174,
+    "sha256": "93cb9d79d4129a9592dd92a60bad7f2afb00a8eff28f35866ead7aec995a5501",
+    "previewSize": 24632,
+    "previewSha256": "a51376b7c8e88e009c60f20af5b9c1157d4e5c3b40dd62f43abc0e873381e0e4",
+    "releases": [
+      {
+        "sha256": "93cb9d79d4129a9592dd92a60bad7f2afb00a8eff28f35866ead7aec995a5501",
+        "version": "1.0.0",
+        "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+        "repository": "github/awesome-copilot",
+        "contentSha256": "5ae5472a1ba60b6faafc6c50c7a77b2316cee973ebc6a56918b21efdec23743c"
+      }
+    ]
+  },
+  {
+    "name": "landing-page-conversion-audit",
+    "title": "Landing page review",
+    "summary": "Find where visitors get stuck and what to improve.",
+    "description": "Review messaging, calls to action and page flow using the page and available traffic evidence.",
+    "requirements": "Provide a page URL or screenshots and any available traffic data.",
+    "publisher": "GitHub community",
+    "license": "MIT",
+    "repository": "github/awesome-copilot",
+    "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+    "version": "1.0.0",
+    "size": 4861,
+    "sha256": "b4d0cf247e3b700ff57f51025b7dc27814e2398a691139dd5468f23b594a3965",
+    "previewSize": 7379,
+    "previewSha256": "84f68e6bd95188db4532804b6cb20cf193fcca660e5a09ed384cfb5834211017",
+    "releases": [
+      {
+        "sha256": "b4d0cf247e3b700ff57f51025b7dc27814e2398a691139dd5468f23b594a3965",
+        "version": "1.0.0",
+        "revision": "82701c24b99488536ca399ff4789a458b7a05db7",
+        "repository": "github/awesome-copilot",
+        "contentSha256": "5a1538f5cf846b0ea4c3bb1ef7308bf9b523a3c1a63e290d298f1f790840f415"
+      }
+    ]
+  }
+]

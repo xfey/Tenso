@@ -1,0 +1,221 @@
+/* Browser adaptations of the shared App shell. No platform authority lives in CSS. */
+.desktop-mobile-navigation-trigger,
+.browser-scratchpad-action {
+  display: none;
+}
+.desktop-shell.is-browser.is-collapsed .desktop-toolbar {
+  padding-left: 16px;
+}
+.is-browser .desktop-sidebar-toolbar {
+  padding-left: 12px;
+}
+.is-browser .desktop-sidebar-brand {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+.is-browser .desktop-sidebar-brand .brand-logo {
+  --brand-logo-width: 62px;
+}
+.desktop-mobile-navigation-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: #15281e30;
+}
+.desktop-shell.desktop-mobile-navigation {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 81;
+  display: flex;
+  width: min(290px, 85vw);
+  height: 100dvh;
+  outline: none;
+  box-shadow: 8px 0 32px #15281e15;
+}
+.desktop-mobile-navigation > .desktop-sidebar {
+  flex: 1;
+  width: 100%;
+}
+.desktop-mobile-navigation .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.browser-scratchpad-sheet .scratchpad-panel {
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  min-height: 0;
+}
+.browser-scratchpad-sheet .scratchpad-panel > .panel-header {
+  display: none;
+}
+.browser-scratchpad-sheet .scratchpad-panel-body.scratchpad {
+  overflow: visible;
+  padding: 16px 8px;
+}
+.browser-scratchpad-sheet .scratchpad-content {
+  overflow: visible;
+}
+@media (max-width: 1100px) {
+  .is-browser .desktop-workspace-body > .chat-workspace-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .is-browser .desktop-workspace-body .chat-side-column {
+    display: none;
+  }
+  .is-browser .browser-scratchpad-action {
+    display: inline-flex;
+  }
+  .is-browser .browser-scratchpad-action .sidebar-button {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    border: 0;
+    border-radius: 6px;
+    box-shadow: none;
+    background: transparent;
+  }
+}
+@media (max-width: 700px) {
+  html:has(.desktop-shell.is-browser),
+  body:has(.desktop-shell.is-browser),
+  #root:has(.desktop-shell.is-browser) {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  .desktop-shell.is-browser:not(.desktop-mobile-navigation) {
+    /* Safari can pan as well as shrink the visible viewport for its keyboard.
+       Anchor the shell once; the conversation absorbs the height change. */
+    position: fixed;
+    top: var(--tutti-viewport-offset-top, 0px);
+    right: 0;
+    left: 0;
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    height: var(--tutti-viewport-height, 100dvh);
+  }
+  .desktop-shell.is-browser :is(input, textarea, [contenteditable="true"]) {
+    /* Avoid Safari focus zoom, which otherwise introduces a second movement. */
+    font-size: 16px;
+  }
+  .is-browser .desktop-mobile-navigation-trigger {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+  .is-browser .desktop-toolbar {
+    gap: 10px;
+    padding-inline: 12px;
+  }
+  .is-browser .desktop-toolbar-actions,
+  .is-browser .desktop-toolbar-context-actions {
+    gap: 6px;
+  }
+  .is-browser .desktop-workspace-body > .chat-workspace-grid {
+    height: 100%;
+    min-height: 0;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .is-browser .desktop-workspace .chat-stream {
+    padding: 20px 16px;
+  }
+  .is-browser .desktop-workspace .composer {
+    padding: 0 12px max(12px, env(safe-area-inset-bottom));
+  }
+  .is-browser .desktop-workspace .reference-board-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(100px, 35%) minmax(0, 1fr);
+  }
+  .is-browser .desktop-workspace .reference-detail-card {
+    border-top: 1px solid var(--color-panel-border);
+  }
+  .is-browser .desktop-settings-content {
+    --desktop-setting-label-width: 90px;
+    --desktop-setting-gap: 12px;
+    padding: 24px 20px 40px;
+  }
+  .is-browser .desktop-settings-content .desktop-settings-section.is-subtle {
+    margin-inline: -8px;
+    padding: 16px 8px;
+  }
+  .is-browser .connectors-panel,
+  .is-browser .desktop-workspace .timeline-panel.is-feed .timeline-events {
+    padding: 20px 16px;
+  }
+  .is-browser .desktop-workspace.has-rail > .artifact-comments-rail {
+    width: min(310px, 88%);
+    z-index: 10;
+  }
+  .is-browser .desktop-workspace .is-phone-preview .artifact-board-body {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .is-browser .desktop-workspace .worklist-page-panel .task-board-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .is-browser .desktop-workspace .task-board-body > .task-detail-card {
+    display: none;
+  }
+  .browser-scratchpad-sheet {
+    max-height: calc(var(--tutti-viewport-height, 100dvh) - 20px);
+  }
+}
+
+.browser-scratchpad-sheet .scratchpad-submit-button {
+  background: var(--color-action-strong);
+  color: white;
+}
+
+.browser-scratchpad-action .sidebar-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 700px) {
+  .is-browser .desktop-toolbar :is(.artifact-comments-action, .artifact-files-action) {
+    width: 32px;
+    min-width: 32px;
+    height: 32px;
+    padding: 6px;
+    justify-content: center;
+  }
+  .is-browser .desktop-toolbar :is(.artifact-comments-action, .artifact-files-action) > span {
+    display: none;
+  }
+  .is-browser .desktop-view-switch button {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+}
+
+/* App navigation handoff uses the existing dialog and download controls. */
+.desktop-app-handoff {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding: 20px 24px 24px;
+}
+.desktop-app-handoff > p {
+  margin: 0 0 4px;
+  color: var(--color-text-secondary, #6b726e);
+  font-size: 14px;
+}
+.desktop-shell.is-browser .desktop-project-entry-actions {
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+}
+.desktop-app-handoff > .action-button {
+  background: var(--color-action-strong);
+  color: white;
+  border-color: transparent;
+  box-shadow: none;
+}

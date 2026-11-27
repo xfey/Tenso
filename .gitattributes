@@ -1,0 +1,3 @@
+# Preserve pinned upstream skill bytes, including upstream whitespace.
+# apps/web/skill-catalog/verify.mts verifies content and archive hashes.
+apps/web/skill-catalog/previews/** -whitespace

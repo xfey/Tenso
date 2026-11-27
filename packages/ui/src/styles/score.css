@@ -1,0 +1,239 @@
+.score-staff {
+  display: block;
+  flex: 0 0 auto;
+  overflow: visible;
+  color: var(--color-score-note);
+}
+
+.score-staff-engraving,
+.score-staff-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.score-staff-svg .vf-stave path {
+  stroke: var(--color-score-line);
+}
+
+.score-unit-mark {
+  color: var(--color-score-note);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.score-unit-mark.is-muted {
+  color: var(--color-score-note-muted);
+}
+
+.score-unit-mark.is-current {
+  color: var(--color-score-note);
+}
+
+.score-staff-svg :is(.vf-beam, .vf-stavetie, .vf-curve, .vf-tuplet) path {
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+.score-staff-svg .vf-stavehairpin path {
+  stroke: currentColor;
+}
+
+.score-unit-hitbox[role="button"] {
+  cursor: pointer;
+  outline: none;
+}
+
+.score-unit-hitbox {
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.score-unit-hitbox:focus-visible {
+  stroke: var(--color-score-focus);
+}
+
+.score-staff.is-revealing .score-unit-mark {
+  animation: tutti-score-unit-reveal 240ms ease-out both;
+  animation-delay: calc(var(--score-unit-index) * 45ms);
+}
+
+.running-score {
+  position: relative;
+  width: 100%;
+  height: 66px;
+  overflow: hidden;
+  color: var(--color-score-note-muted);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%);
+}
+
+.running-score-track {
+  display: flex;
+  width: max-content;
+  animation: tutti-running-score-scroll var(--score-loop-duration) linear
+    var(--score-scroll-delay, 0ms) infinite both;
+  will-change: transform;
+}
+
+.running-score .score-staff {
+  color: var(--color-score-note-muted);
+  transform: translateY(-8px);
+}
+
+.running-score .score-unit-mark {
+  color: var(--color-score-note-muted);
+}
+
+.running-score .score-staff-svg .vf-stave path {
+  opacity: 0.62;
+}
+
+.running-score-track .vf-stave {
+  animation: tutti-running-score-staff-reveal 320ms ease-out both;
+}
+
+.running-score .score-staff.is-revealing .score-unit-mark {
+  animation-delay: var(--score-note-reveal-delay, 420ms);
+}
+
+.running-score.is-paused .running-score-track {
+  animation-play-state: paused;
+}
+
+.running-score.is-complete {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 100%);
+}
+
+.running-score-coda {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  height: 66px;
+}
+
+.running-score-coda .score-staff {
+  flex: 0 0 auto;
+  animation: tutti-running-score-coda 2800ms linear both;
+}
+
+.execution-score-card .execution-progress-body {
+  display: grid;
+  gap: 2px;
+  padding: 9px 16px 8px;
+}
+
+.execution-score-card .execution-score-stage {
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: 4px;
+  padding-bottom: 3px;
+}
+
+.execution-score-card .execution-score-stage.has-marker,
+.execution-score-card .execution-score-stage.has-loader {
+  grid-template-columns: 24px minmax(0, 1fr);
+}
+
+.execution-score-stage::before {
+  display: none;
+}
+
+.execution-score-staff {
+  margin-top: 2px;
+}
+
+.execution-score-card.is-score-complete .execution-progress-step-label {
+  color: var(--color-ink);
+}
+
+.execution-score-card.is-score-paused .execution-progress-step-label {
+  color: var(--color-warning);
+}
+
+.execution-score-live-detail {
+  animation: tutti-execution-score-detail-in 180ms ease-out both;
+}
+
+.timeline-score-index {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: 72px;
+  padding: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overscroll-behavior-inline: contain;
+}
+
+.timeline-score-index .score-staff {
+  transform: translateY(0);
+}
+
+@keyframes tutti-score-unit-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tutti-running-score-staff-reveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tutti-running-score-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes tutti-running-score-coda {
+  from {
+    opacity: 0.7;
+    transform: translateX(14%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes tutti-execution-score-detail-in {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .score-staff.is-revealing .score-unit-mark,
+  .running-score-track .vf-stave,
+  .running-score-track,
+  .running-score-coda .score-staff,
+  .execution-score-live-detail {
+    animation: none;
+  }
+}

@@ -1,0 +1,1305 @@
+{
+  "schemaVersion": 3,
+  "id": "schubert-standchen",
+  "shortName": "Schubert Ständchen",
+  "composer": "Franz Schubert",
+  "work": "Schwanengesang, D. 957",
+  "movement": "No. 4. Ständchen",
+  "tempo": 72,
+  "meter": [
+    3,
+    4
+  ],
+  "clef": "treble",
+  "keySignatureFifths": -1,
+  "source": {
+    "provider": "OpenScore Lieder Corpus",
+    "license": "CC0 1.0",
+    "landingPageUrl": "https://musescore.com/openscore-lieder-corpus/scores/5004835",
+    "url": "https://raw.githubusercontent.com/OpenScore/Lieder/main/scores/Schubert,_Franz/Schwanengesang,_D.957/4_St%C3%A4ndchen/lc5004835.mxl",
+    "format": "MusicXML",
+    "downloadSha256": "11f8bd4edfd11dc303d4b46d480cf110cb7015af303abf0d3848c40984c202a1",
+    "retrievedOn": "2026-07-31",
+    "sourceFile": "lc5004835.mxl",
+    "part": "voice / P1 (Voice)",
+    "selection": "measures 1–38",
+    "transposeSemitones": 0
+  },
+  "units": [
+    {
+      "measure": 5,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 5,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 5,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 6,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 6,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "quarter"
+        }
+      ]
+    },
+    {
+      "measure": 6,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ]
+    },
+    {
+      "measure": 6,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 7,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 7,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 7,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 8,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F4"
+            }
+          ],
+          "duration": "half"
+        }
+      ]
+    },
+    {
+      "measure": 8,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "quarter"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 9,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 10,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 11,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 11,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 11,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 12,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 12,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 12,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 13,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 13,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 13,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 14,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "half"
+        }
+      ]
+    },
+    {
+      "measure": 14,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "quarter"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 15,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 16,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 17,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "sixteenth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 17,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 17,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 18,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "sixteenth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 18,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F4"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 18,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 19,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C5"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 19,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 19,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 19,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 20,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 21,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 21,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F#4",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 21,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "Bb4"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 21,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 22,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F4"
+            }
+          ],
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 23,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "sixteenth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 23,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 23,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 24,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "sixteenth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 24,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "F#4",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 24,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 25,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "B4",
+              "displayAccidental": "natural"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "sixteenth",
+          "grace": true
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "B4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 25,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A#4",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "B4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 25,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 25,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "B4"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 26,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 27,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "eighth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 27,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "G5"
+            }
+          ],
+          "duration": "quarter",
+          "dots": 1
+        }
+      ]
+    },
+    {
+      "measure": 27,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "eighth"
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 28,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 29,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 30,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 31,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 32,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 33,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 34,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 35,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 36,
+      "symbols": [
+        {
+          "kind": "rest",
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 37,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "D5"
+            }
+          ],
+          "duration": "half",
+          "dots": 1
+        }
+      ],
+      "barAfter": "single"
+    },
+    {
+      "measure": 38,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "A4"
+            }
+          ],
+          "duration": "sixteenth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5",
+              "displayAccidental": "sharp"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        }
+      ],
+      "beam": true
+    },
+    {
+      "measure": 38,
+      "symbols": [
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "C#5"
+            }
+          ],
+          "duration": "sixteenth"
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "eighth",
+          "dots": 1
+        },
+        {
+          "kind": "note",
+          "pitches": [
+            {
+              "name": "E5"
+            }
+          ],
+          "duration": "sixteenth"
+        }
+      ],
+      "beam": true
+    }
+  ]
+}

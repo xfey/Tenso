@@ -1,0 +1,573 @@
+/*
+ * Shared Chat event card family.
+ * Task results, clarification rounds, and approvals compose this surface.
+ */
+
+.message.is-chat-event {
+  display: block;
+  min-width: 0;
+  padding: 4px 0 12px calc(var(--message-avatar-size, var(--size-avatar)) + 18px);
+}
+
+.chat-event-card {
+  --chat-event-accent: var(--color-muted);
+  --chat-event-soft: var(--color-surface-muted);
+  position: relative;
+  display: block;
+  width: min(100%, 780px);
+  min-width: 0;
+  overflow: hidden;
+  color: inherit;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line-soft);
+  border-radius: var(--radius-chat-item);
+  box-shadow: none;
+}
+
+.chat-event-card::before {
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 0;
+  z-index: 2;
+  width: 3px;
+  content: "";
+  background: var(--chat-event-accent);
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
+  opacity: 0.82;
+}
+
+.chat-event-card.is-success {
+  --chat-event-accent: var(--color-action-strong);
+  --chat-event-soft: var(--color-action-wash);
+}
+
+.chat-event-card.is-warning {
+  --chat-event-accent: var(--color-warning);
+  --chat-event-soft: color-mix(in srgb, var(--color-warning-soft) 72%, var(--color-surface));
+}
+
+.chat-event-card.is-danger {
+  --chat-event-accent: var(--color-error-strong);
+  --chat-event-soft: var(--color-error-soft);
+  border-color: color-mix(in srgb, var(--color-error-strong) 18%, var(--color-line));
+}
+
+.chat-event-card.is-neutral {
+  --chat-event-accent: var(--color-muted);
+  --chat-event-soft: var(--color-surface-muted);
+}
+
+button.chat-event-card {
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+button.chat-event-card:disabled {
+  cursor: default;
+}
+
+button.chat-event-card:not(:disabled):hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-state-border);
+  transform: translateY(-1px);
+}
+
+button.chat-event-card:focus-visible,
+.chat-event-card > summary:focus-visible {
+  outline: var(--ring-sync);
+  outline-offset: -3px;
+}
+
+.chat-event-card.is-compact {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 24px;
+  gap: 11px;
+  align-items: start;
+  padding: 14px 13px 14px 15px;
+}
+
+.chat-event-card-status-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  color: var(--chat-event-accent);
+  background: var(--chat-event-soft);
+  border-radius: var(--radius-chat-item);
+}
+
+.chat-event-card-status-icon svg,
+.chat-event-card-status-icon i {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2;
+}
+
+.chat-event-card-header {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 11px;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px 12px 15px;
+  list-style: none;
+  background: var(--color-surface);
+}
+
+summary.chat-event-card-header {
+  cursor: pointer;
+}
+
+.chat-event-card-header::-webkit-details-marker {
+  display: none;
+}
+
+.chat-event-card-title {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.chat-event-card-title > strong {
+  color: var(--color-ink);
+  font-size: 0.9rem;
+  font-weight: 850;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.chat-event-card-meta {
+  color: var(--chat-event-accent);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.chat-event-card-toggle {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  color: var(--color-muted);
+  transition: transform 160ms ease;
+}
+
+.chat-event-card-toggle svg,
+.chat-event-card-toggle i {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.8;
+}
+
+.chat-event-card[open] .chat-event-card-toggle {
+  transform: rotate(180deg);
+}
+
+.chat-event-card-body {
+  display: grid;
+  gap: 0;
+  min-width: 0;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-line-soft);
+}
+
+.chat-event-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  padding: 11px 14px;
+  background: var(--color-surface-subtle);
+  border-top: 1px solid var(--color-line-soft);
+}
+
+.chat-event-primary-action {
+  min-height: 34px;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.chat-event-primary-action svg {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+}
+
+.chat-event-thread {
+  display: grid;
+  gap: 2px;
+  padding: 0 16px 7px;
+}
+
+.chat-event-message {
+  display: grid;
+  grid-template-columns: var(--message-avatar-size, var(--size-avatar)) minmax(0, 1fr);
+  gap: 11px;
+  align-items: start;
+  min-width: 0;
+  padding: 9px 0;
+}
+
+.chat-event-message-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.chat-event-message .message-meta {
+  grid-row: auto;
+  grid-column: auto;
+}
+
+.chat-event-message-copy p {
+  color: var(--color-body);
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.52;
+  overflow-wrap: anywhere;
+}
+
+.chat-event-composer {
+  padding: 2px 14px 12px calc(var(--message-avatar-size, var(--size-avatar)) + 27px);
+  background: var(--color-surface);
+  border-top: 0;
+}
+
+.chat-event-composer-input-shell {
+  --composer-control-size: 36px;
+  --composer-tool-size: 28px;
+  min-height: var(--composer-control-size);
+  padding: 3px 5px 3px 11px;
+}
+
+.chat-event-composer-tools {
+  align-self: end;
+}
+
+.chat-event-composer .mention-input {
+  --mention-input-font-size: 0.84rem;
+}
+
+.chat-event-composer .mention-input-editor {
+  width: 100%;
+  min-width: 0;
+  min-height: 26px;
+  max-height: calc((var(--mention-input-font-size) * var(--mention-input-line-height)) * 4 + 4px);
+  padding: 2px 0;
+  overflow-y: auto;
+  color: var(--color-body);
+  font-family: var(--font-body);
+  font-size: var(--mention-input-font-size);
+  font-weight: 500;
+  line-height: var(--mention-input-line-height);
+  caret-color: var(--color-action-strong);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+.chat-event-composer .mention-input-editor:empty::before {
+  color: var(--color-placeholder);
+  font-weight: 500;
+  content: attr(data-placeholder);
+}
+
+.chat-event-composer .mention-input-editor:focus {
+  outline: none;
+}
+
+.chat-event-send-button {
+  flex: 0 0 var(--composer-tool-size);
+  width: var(--composer-tool-size);
+  min-width: var(--composer-tool-size);
+  height: var(--composer-tool-size);
+  color: var(--color-action-text);
+  background: var(--color-action);
+}
+
+.chat-clarification-card .chat-event-card-body {
+  border-top: 0;
+}
+
+.chat-task-result-card-main {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.chat-task-result-card-open {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 24px;
+  gap: 11px;
+  align-items: start;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 13px 14px 15px;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  transition: background 160ms ease;
+}
+
+.chat-task-result-card-open:disabled {
+  cursor: default;
+}
+
+.chat-task-result-card-open:not(:disabled):hover {
+  background: var(--color-surface-hover);
+}
+
+.chat-task-result-card-open:focus-visible {
+  outline: var(--ring-sync);
+  outline-offset: -3px;
+}
+
+.chat-task-result-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 9px 13px 11px;
+  background: var(--color-surface-subtle);
+  border-top: 1px solid var(--color-line-soft);
+}
+
+.chat-task-result-card-state {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.chat-task-result-card-main > strong {
+  color: var(--color-ink);
+  font-size: 0.9rem;
+  font-weight: 850;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.chat-task-result-card-module,
+.chat-task-result-card-error-code {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 850;
+  line-height: 1.25;
+}
+
+.chat-task-result-card-error-code {
+  color: var(--color-error-strong);
+}
+
+.chat-task-result-card-summary {
+  color: var(--color-body);
+  font-size: 0.83rem;
+  font-weight: 550;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.chat-task-result-card-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  margin-top: 2px;
+}
+
+.chat-task-result-card-file {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  max-width: 100%;
+  padding: 3px 7px;
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.2;
+  background: color-mix(in srgb, var(--color-surface-muted) 78%, transparent);
+  border-radius: 7px;
+}
+
+.chat-task-result-card-file svg,
+.chat-task-result-card-file i {
+  flex: 0 0 auto;
+  width: 13px;
+  height: 13px;
+  stroke-width: 2;
+}
+
+.chat-task-result-card-file span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-task-result-card-arrow {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  color: var(--color-muted);
+}
+
+.chat-task-result-card-arrow svg,
+.chat-task-result-card-arrow i {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.8;
+}
+
+.chat-approval-card-content {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px 16px 14px 54px;
+}
+
+.chat-approval-card-summary,
+.chat-approval-card-reason,
+.chat-approval-card-resolution {
+  margin: 0;
+  color: var(--color-body);
+  font-size: 0.84rem;
+  font-weight: 550;
+  line-height: 1.52;
+  overflow-wrap: anywhere;
+}
+
+.chat-approval-card-reason,
+.chat-approval-card-resolution {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.chat-approval-card-detail {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 11px;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-line-soft);
+  border-radius: 6px;
+}
+
+.chat-approval-card-detail-label {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.chat-approval-card-detail-code,
+.chat-approval-card-detail-text {
+  display: block;
+  min-width: 0;
+  color: var(--color-body);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.chat-approval-card-detail-code {
+  white-space: pre-wrap;
+}
+
+.chat-approval-card-actions {
+  align-items: center;
+}
+
+.chat-approval-card-decision {
+  min-height: 34px;
+  padding: 0 11px;
+  white-space: nowrap;
+}
+
+.chat-approval-card-decision svg,
+.chat-approval-card-decision i {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+}
+
+.chat-approval-card-decision.is-danger {
+  color: var(--color-error-strong);
+  border-color: color-mix(in srgb, var(--color-error-strong) 24%, var(--color-line-strong));
+}
+
+@media (max-width: 760px) {
+  .message.is-chat-event {
+    display: block;
+    padding-left: 0;
+  }
+
+  .chat-event-card.is-compact {
+    grid-template-columns: 24px minmax(0, 1fr) 20px;
+    gap: 8px;
+    padding: 12px 10px 12px 13px;
+  }
+
+  .chat-event-card-header {
+    grid-template-columns: 26px minmax(0, 1fr) auto;
+    gap: 9px;
+    padding: 11px 11px 11px 13px;
+  }
+
+  .chat-clarification-card.is-fixed-open > .chat-event-card-header {
+    grid-template-columns: 26px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .chat-event-thread {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .chat-clarification-card.is-fixed-open .chat-event-primary-action {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    width: 100%;
+    min-height: 38px;
+  }
+
+  .chat-event-composer {
+    padding-right: 12px;
+    padding-left: 15px;
+  }
+
+  .chat-approval-card-content {
+    padding-right: 13px;
+    padding-left: 15px;
+  }
+
+  .chat-approval-card-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .chat-approval-card-decision {
+    width: 100%;
+    min-height: 38px;
+  }
+}

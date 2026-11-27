@@ -1,0 +1,66 @@
+{
+  "name": "@tutti/server",
+  "version": "0.1.168",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "tenso": "./dist/server-shell/cli/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "migrations",
+    "prompts",
+    "desktop-assets",
+    "web",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD-PARTY-NOTICES.md",
+    "third-party"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --config vitest.config.mjs",
+    "test:integration": "vitest run --config vitest.integration.config.mjs",
+    "test:artifact-preview": "vitest run --config vitest.artifact-preview.config.mjs",
+    "prepare:pack": "node prepare-package-assets.mjs",
+    "pack:dry-run": "npm run prepare:pack && node pack-dry-run.mjs",
+    "smoke:packed-cli": "npm run prepare:pack && node smoke-packed-cli.mjs",
+    "smoke:desktop-protocol": "node smoke-desktop-protocol.mjs",
+    "smoke:codex-app-server": "tsx --conditions=development src/providers/openai/app-server/smoke-cli.ts",
+    "smoke:reference-freshness": "tsx --conditions=development src/chat-assistant/reference-freshness-smoke-cli.ts",
+    "smoke:communication-language": "tsx --conditions=development src/communication-language/live-smoke-cli.ts",
+    "smoke:codex-durable-session": "tsx --conditions=development src/providers/openai/app-server/durable-session-smoke-cli.ts",
+    "smoke:task-bound-follow-up": "vitest run --config vitest.integration.config.mjs src/control-plane/index.test.ts -t \"smoke: task-bound follow-up\"",
+    "launch": "tsx --conditions=development src/server-shell/cli/cli.ts launch"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/static": "^10.1.12",
+    "@fastify/websocket": "^11.2.0",
+    "@openai/codex": "0.162.1",
+    "@tutti/relay-client": "0.0.0",
+    "@tutti/shared": "0.0.0",
+    "better-sqlite3": "^12.9.0",
+    "fastify": "^5.12.8",
+    "openai": "^6.34.0",
+    "prebuild-install": "npm:@scrypted/prebuild-install@7.1.10",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.3",
+    "yauzl": "^3.3.2"
+  },
+  "devDependencies": {
+    "@tutti/api-client": "0.0.0",
+    "@types/yauzl": "^2.10.3"
+  },
+  "license": "Apache-2.0"
+}

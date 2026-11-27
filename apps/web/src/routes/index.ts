@@ -1,0 +1,16 @@
+export { JoinPage } from "./join.js";
+export { FeishuProjectPage, LegacyFeishuProjectRedirect } from "./feishu-project.js";
+export { HomePage } from "./home.js";
+export { LocalConsolePage } from "./local-console.js";
+export { LocalConsoleAccountGatePage } from "./local-console-account-gate.js";
+export { ProjectCenterPage } from "./project-center.js";
+export { ProviderSetupPage } from "./provider-setup.js";
+export { WorkspacePage } from "./workspace-chat.js";
+export { WorkspaceProjectRuntime } from "./workspace-events.js";
+export { WorkspaceOnboardingTour } from "./workspace-onboarding-tour.js";
+export { WorkspaceArtifactsPage } from "./workspace-artifacts.js";
+export { WorkspaceReferencesPage } from "./workspace-references.js";
+export { WorkspaceSettingsPage } from "./workspace-settings.js";
+export { WorkspaceSkillsPage } from "./workspace-skills.js";
+export { WorkspaceTimelinePage } from "./workspace-timeline.js";
+export { WorkspaceWorklistPage } from "./workspace-worklist.js";

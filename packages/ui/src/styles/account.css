@@ -1,0 +1,365 @@
+.account-sidebar-actions {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+.account-sidebar-menu {
+  width: 100%;
+  min-width: 0;
+}
+.account-sidebar-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 40px;
+  padding: 6px;
+  border-radius: 8px;
+  color: var(--color-text);
+  font: 400 var(--desktop-font-ui)/20px var(--font-body);
+}
+.account-sidebar-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-profile-name:hover {
+  background: var(--color-surface-hover);
+}
+.account-sidebar-menu > summary > .avatar {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  font-size: 12px;
+}
+.account-sidebar-menu > .overflow-menu-content {
+  width: min(184px, calc(100vw - 24px));
+  font-size: var(--desktop-font-ui);
+}
+.account-sidebar-menu > .overflow-menu-content > button {
+  border-radius: 6px;
+}
+.account-sidebar-menu > .overflow-menu-content > button > svg {
+  color: var(--color-muted);
+}
+.account-sidebar-menu > .overflow-menu-content > button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.account-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 0 28px;
+  min-width: 0;
+}
+.account-profile-avatar {
+  position: relative;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.account-profile-avatar > .avatar {
+  width: 64px;
+  height: 64px;
+  font-size: 24px;
+  border-radius: 50%;
+}
+.account-avatar-edit {
+  position: absolute;
+  right: -2px;
+  bottom: -1px;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  color: var(--color-muted);
+}
+.account-avatar-edit svg {
+  width: 12px;
+  height: 12px;
+}
+.account-profile-identity {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 6px;
+}
+.account-profile-identity > span {
+  font-size: 13px;
+  color: var(--color-muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-profile-name {
+  border: 0;
+  background: none;
+  padding: 0;
+  border-radius: 4px;
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--color-text);
+  font-family: inherit;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.account-profile-header > .quiet-button {
+  flex-shrink: 0;
+  width: auto;
+}
+.account-invitation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.account-invitation-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--color-line);
+  min-width: 0;
+}
+.account-invitation-row:last-child {
+  border-bottom: 0;
+}
+.account-invitation-row > svg {
+  width: 19px;
+  height: 19px;
+  color: var(--color-muted);
+  flex-shrink: 0;
+}
+.account-invitation-details {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.account-invitation-details > span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.account-invitation-details > small {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+.account-inline-actions {
+  --color-action: var(--color-action-strong);
+  --color-action-hover: var(--color-action-strong);
+  --color-action-text: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.account-inline-actions > .quiet-button,
+.account-inline-actions > .action-button {
+  width: auto;
+  white-space: nowrap;
+}
+.account-avatar-dialog {
+  width: min(400px, calc(100vw - 32px));
+}
+.account-avatar-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.account-avatar-crop {
+  width: 240px;
+  height: 240px;
+  align-self: center;
+  border-radius: 50%;
+  touch-action: none;
+  cursor: grab;
+  background-repeat: no-repeat;
+  background-color: var(--color-surface-muted);
+}
+.account-avatar-zoom {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+.account-avatar-zoom input {
+  flex: 1;
+  accent-color: var(--color-action-strong);
+}
+.account-avatar-position {
+  display: flex;
+  gap: 12px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+.account-avatar-position label {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.account-avatar-position input {
+  width: 100%;
+  accent-color: var(--color-action-strong);
+}
+.account-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+}
+.account-profile-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.account-credits-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.account-credit-balance {
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1px;
+}
+.account-credit-balance small {
+  font-size: 13px;
+  color: var(--color-muted);
+  letter-spacing: 0;
+  margin-left: 8px;
+}
+.account-credit-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 14px;
+}
+.account-credit-period {
+  color: var(--color-muted);
+  font: inherit;
+  font-size: 13px;
+  border: 0;
+  background: transparent;
+  padding: 6px 20px 6px 6px;
+  cursor: pointer;
+}
+.account-credit-summary {
+  display: flex;
+  gap: 24px;
+  padding: 4px 0 16px;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+.account-credit-summary strong {
+  font-weight: 400;
+  color: var(--color-text);
+  margin-left: 6px;
+}
+.account-credit-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.account-credit-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--color-line);
+  font-size: 14px;
+  min-width: 0;
+}
+.account-credit-row > svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-muted);
+}
+.account-credit-row > span:first-of-type {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-credit-row > small {
+  color: var(--color-muted);
+}
+.account-credit-row > span:last-of-type {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.account-credit-detail {
+  padding: 12px 0 12px 30px;
+  border-bottom: 1px dashed var(--color-line);
+}
+.account-credit-detail summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 13px;
+}
+.account-credit-detail p {
+  font-size: 12px;
+  color: var(--color-muted);
+  margin: 10px 0 0;
+}
+@media (max-width: 600px) {
+  .account-profile-header {
+    gap: 12px;
+  }
+  .account-profile-header > .quiet-button {
+    padding: 6px;
+    font-size: 12px;
+  }
+  .account-profile-avatar > .avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+  }
+  .account-profile-name {
+    font-size: 20px;
+  }
+  .account-invitation-row {
+    flex-wrap: wrap;
+  }
+  .account-invitation-row .account-inline-actions {
+    margin-left: auto;
+  }
+  .account-credit-toolbar {
+    flex-wrap: wrap;
+  }
+  .account-credit-summary {
+    gap: 16px;
+  }
+}
+
+.account-credit-detail summary {
+  font-weight: 400;
+}

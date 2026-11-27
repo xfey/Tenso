@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1180" viewBox="0 0 2048 1180" role="img" aria-labelledby="title description">
+  <title id="title">Mozart — Symphony No. 18 / Allegro — rhythmic modules</title>
+  <desc id="description">Phrase windows become a balanced, deterministically scattered set of blocks, circles, steps, dots and stripes.</desc>
+  <rect width="100%" height="100%" fill="#F8FAF9" />
+  <ellipse data-role="module-circle" cx="506.48" cy="1050.98" rx="120.62" ry="120.62" fill="#DFE4E2" opacity="0.767" />
+  <ellipse data-role="module-circle" cx="90.24" cy="754.35" rx="109.39" ry="109.39" fill="#F0F2F1" opacity="0.773" />
+  <rect data-role="module-stripe" x="1777.43" y="-26.60" width="26.79" height="230.35" rx="0.00" fill="#E7EBE9" opacity="0.769" />
+  <rect data-role="module-stripe" x="1823.50" y="-26.60" width="26.79" height="230.35" rx="0.00" fill="#E7EBE9" opacity="0.769" />
+  <rect data-role="module-stripe" x="1869.57" y="-26.60" width="26.79" height="230.35" rx="0.00" fill="#E7EBE9" opacity="0.769" />
+  <rect data-role="module-stripe" x="1915.64" y="-26.60" width="26.79" height="230.35" rx="0.00" fill="#E7EBE9" opacity="0.769" />
+  <rect data-role="module-stripe" x="1961.72" y="-26.60" width="26.79" height="230.35" rx="0.00" fill="#E7EBE9" opacity="0.769" />
+  <ellipse data-role="module-circle" cx="857.59" cy="127.96" rx="114.49" ry="114.49" fill="#EDF0EE" opacity="0.762" />
+  <rect data-role="module-square" x="1814.43" y="870.01" width="228.90" height="228.90" rx="0.00" fill="#DFE4E2" opacity="0.769" />
+  <ellipse data-role="module-dot" cx="1964.16" cy="142.15" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2016.39" cy="142.15" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2068.63" cy="142.15" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="1964.16" cy="194.38" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2016.39" cy="194.38" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2068.63" cy="194.38" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="1964.16" cy="246.61" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2016.39" cy="246.61" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="2068.63" cy="246.61" rx="12.19" ry="12.19" fill="#F0F2F1" opacity="0.778" />
+  <ellipse data-role="module-dot" cx="916.55" cy="1005.69" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="971.56" cy="1005.69" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="1026.57" cy="1005.69" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="916.55" cy="1060.70" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="971.56" cy="1060.70" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="1026.57" cy="1060.70" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="916.55" cy="1115.71" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="971.56" cy="1115.71" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <ellipse data-role="module-dot" cx="1026.57" cy="1115.71" rx="12.84" ry="12.84" fill="#E7EBE9" opacity="0.767" />
+  <rect data-role="module-square" x="1841.04" y="443.23" width="187.65" height="187.65" rx="0.00" fill="#DFE4E2" opacity="0.775" />
+  <rect data-role="module-square" x="409.96" y="394.80" width="208.44" height="208.44" rx="0.00" fill="#DFE4E2" opacity="0.768" />
+  <ellipse data-role="module-dot" cx="1337.55" cy="53.03" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1397.15" cy="53.03" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1456.74" cy="53.03" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1337.55" cy="112.62" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1397.15" cy="112.62" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1456.74" cy="112.62" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1337.55" cy="172.22" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1397.15" cy="172.22" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <ellipse data-role="module-dot" cx="1456.74" cy="172.22" rx="13.91" ry="13.91" fill="#E7EBE9" opacity="0.783" />
+  <polygon data-role="module-step" points="1226.12,577.27 1401.01,577.27 1401.01,712.67 1508.19,712.67 1508.19,859.35 1226.12,859.35" fill="#EDF0EE" opacity="0.768" />
+  <rect data-role="module-stripe" x="328.85" y="259.28" width="21.26" height="182.81" rx="0.00" fill="#DFE4E2" opacity="0.765" />
+  <rect data-role="module-stripe" x="365.42" y="259.28" width="21.26" height="182.81" rx="0.00" fill="#DFE4E2" opacity="0.765" />
+  <rect data-role="module-stripe" x="401.98" y="259.28" width="21.26" height="182.81" rx="0.00" fill="#DFE4E2" opacity="0.765" />
+  <rect data-role="module-stripe" x="438.54" y="259.28" width="21.26" height="182.81" rx="0.00" fill="#DFE4E2" opacity="0.765" />
+  <rect data-role="module-stripe" x="475.11" y="259.28" width="21.26" height="182.81" rx="0.00" fill="#DFE4E2" opacity="0.765" />
+  <rect data-role="module-stripe" x="441.33" y="134.61" width="168.80" height="19.63" rx="0.00" fill="#F0F2F1" opacity="0.776" />
+  <rect data-role="module-stripe" x="441.33" y="168.37" width="168.80" height="19.63" rx="0.00" fill="#F0F2F1" opacity="0.776" />
+  <rect data-role="module-stripe" x="441.33" y="202.13" width="168.80" height="19.63" rx="0.00" fill="#F0F2F1" opacity="0.776" />
+  <rect data-role="module-stripe" x="441.33" y="235.89" width="168.80" height="19.63" rx="0.00" fill="#F0F2F1" opacity="0.776" />
+  <rect data-role="module-stripe" x="441.33" y="269.65" width="168.80" height="19.63" rx="0.00" fill="#F0F2F1" opacity="0.776" />
+  <polygon data-role="module-step" points="-43.22,324.83 -43.22,171.25 75.68,171.25 75.68,77.12 204.49,77.12 204.49,324.83" fill="#E7EBE9" opacity="0.763" />
+  <polygon data-role="edge-arc" points="0.00,1180.00 -0.00,845.54 21.87,846.26 43.66,848.40 65.25,851.97 86.56,856.94 107.51,863.29 127.99,871.00 147.93,880.03 167.23,890.35 185.81,901.91 203.60,914.66 220.52,928.54 236.50,943.50 251.46,959.48 265.34,976.40 278.09,994.19 289.65,1012.77 299.97,1032.07 309.00,1052.01 316.71,1072.49 323.06,1093.44 328.03,1114.75 331.60,1136.34 333.74,1158.13 334.46,1180.00" fill="#EDF0EE" opacity="0.640" />
+  <polygon data-role="edge-arc" points="2048.00,0.00 2048.00,358.04 2024.58,357.27 2001.27,354.97 1978.15,351.16 1955.33,345.84 1932.91,339.04 1910.99,330.78 1889.64,321.11 1868.98,310.07 1849.09,297.70 1830.04,284.05 1811.93,269.19 1794.83,253.17 1778.81,236.07 1763.95,217.96 1750.30,198.91 1737.93,179.02 1726.89,158.36 1717.22,137.01 1708.96,115.09 1702.16,92.67 1696.84,69.85 1693.03,46.73 1690.73,23.42 1689.96,0.00" fill="#DFE4E2" opacity="0.600" />
+</svg>
